@@ -1,0 +1,6 @@
+.navs:hover{
+    transition:0.2s ease-in-out;
+    background: rgba(26, 115, 232, 1);
+    color:white;
+    cursor:pointer;
+}

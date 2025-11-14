@@ -1,0 +1,1 @@
+export const LoginUrl = "https://noncontemporaneous-shaun-noncastigating.ngrok-free.dev/api/admin/login";
